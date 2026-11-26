@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+credentials/
+
+# Personal data — Mom's photos, PPTs/notes, generated outputs, and the local DB
+assets/characters/mom/*
+!assets/characters/mom/.gitkeep
+assets/manuscripts/*
+!assets/manuscripts/.gitkeep
+output/
+data/*.db
